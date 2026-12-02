@@ -1,0 +1,51 @@
+# CT-0029 v1 — Máy ghi (lời + chữ trên hình)
+
+## Lời đọc
+- mo: Thị trường vẽ nhiễu mỗi giây.
+- nhac: Cây bút của Đì-ri-vồ thì hiếm khi hạ xuống.
+- hoc: Nó là thuật toán ây-ai, học giá và khối lượng từ năm hai nghìn không trăm mười lăm.
+- dong: Nhiều mô hình cùng dự đoán. Đồng thuận, bút mới hạ.
+- ke: Nét đầu tiên là kế hoạch: giá vào, mục tiêu, cắt lỗ, viết trước khi giá chạy.
+- chay: Như mã vê-lờ-bê: hơn hai tháng đi ngang, kế hoạch không xê dịch, rồi chạm mục tiêu, cộng mười phẩy bốn phần trăm.
+- net: Cả hành trình gập lại thành một nét.
+- so: Bảy trăm sáu mươi lần đóng từ năm hai nghìn không trăm hai mươi. Nét đi xuống vẫn nằm nguyên đó.
+- kiem: Sổ công khai trên Đì-ri-vồ chấm ây ai. Tiền ở công ty chứng khoán, quyết định là của nhà đầu tư.
+
+## Chữ trên hình
+- Thị trường vẽ nhiễu mỗi giây.
+- 293
+- ngày có khuyến nghị cổ phiếu mới
+- trên 1,807 ngày thứ Hai–Sáu từ 31/12/2019
+- 2015
+- dữ liệu giá và khối lượng thuật toán AI học từ đó
+- Nhiều mô hình cùng dự đoán.
+- Đồng thuận, bút mới hạ.
+- VLB · kế hoạch viết ngày 20/07/2026
+- Mục tiêu +10.91%
+- Giá vào 48,230 ₫
+- Cắt lỗ −10.91%
+- Phiên 1
+- 21/07/2026
+- hơn hai tháng quanh giá vào
+- +10.41%
+- chạm mục tiêu +10.91% ngày 27/10/2026 · sau chi phí
+- Cả hành trình gập lại thành một nét.
+- 760
+- lần đóng từ 2020 · mỗi lần một nét
+- 275
+- nét đi xuống vẫn nằm nguyên đó
+- Khuyến nghị cổ phiếu ·
+- 341
+- Tín hiệu phái sinh VN30F1M ·
+- 419
+- 2020
+- 2022
+- 2024
+- 2026
+- derival.ai
+- Sổ đã đóng, công khai
+- Tiền ở công ty chứng khoán.
+- Quyết định là của nhà đầu tư.
+- Đừng chỉ tin lời chúng tôi.
+- Xem sổ đã đóng ở derival.ai
+- Kết quả quá khứ không đảm bảo kết quả tương lai. Nội dung mang tính thông tin, không phải tư vấn đầu tư.
