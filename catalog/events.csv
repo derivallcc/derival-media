@@ -37,3 +37,4 @@ at,work_id,version,event,from_status,to_status,actor,actor_type,ref,note
 2026-12-03T00:44:25+07:00,CT-0029,v1,created,,testing,studio:archive_run,system,RUN-cb3e8634130568950ff4,
 2026-12-03T09:29:24+07:00,CT-0030,v1,created,,testing,studio:phien-tay,system,phien-tay-2026-12-03,
 2026-12-03T14:44:14+07:00,CT-0031,v1,created,,testing,studio:archive_run,system,RUN-795ed98cdf4570d2f5b4,
+2026-12-04T13:16:52+07:00,CT-0032,v1,created,,testing,studio:phien-tay,system,phien-tay-2026-12-04,
