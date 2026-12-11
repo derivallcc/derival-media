@@ -46,3 +46,4 @@ at,work_id,version,event,from_status,to_status,actor,actor_type,ref,note
 2026-12-08T01:55:24+07:00,CT-0038,v1,created,,testing,studio:archive_run,system,RUN-3d1b85190635f60825e7,
 2026-12-08T02:41:49+07:00,CT-0039,v1,created,,testing,studio:archive_run,system,RUN-0141e3f380b5eb0cc2d4,
 2026-12-11T10:30:17+07:00,CT-0042,v1,created,,testing,studio:archive_run,system,RUN-0728c795e626184651d4,
+2026-12-11T12:34:43+07:00,CT-0044,v1,created,,testing,studio:archive_run,system,RUN-353c7e624f4706f2f5fb,
