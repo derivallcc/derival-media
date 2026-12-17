@@ -1,3 +1,10 @@
+# Xuống dòng LF cố định: máy Windows (core.autocrlf) checkout CRLF làm sai sha tài sản bất biến (AW261217AC).
+* text=auto eol=lf
+*.mp4 binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
 # Bảng chỉ thêm: hai người ghi (studio, social-intel) cùng thêm dòng thì git gộp cả hai.
 # media.py build gộp dòng trùng khoá sau merge; index.csv và intel/summary.csv luôn sinh lại.
 catalog/*.csv merge=union

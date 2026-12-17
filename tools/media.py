@@ -516,7 +516,7 @@ def check(args=None) -> int:
     on_disk = set()
     for d in ("media", "test"):
         if p(d).exists():
-            on_disk |= {str(f.relative_to(ROOT)) for f in p(d).rglob("*") if f.is_file() and f.name != ".gitkeep"}
+            on_disk |= {f.relative_to(ROOT).as_posix() for f in p(d).rglob("*") if f.is_file() and f.name != ".gitkeep"}
     for a in assets:
         aid = a["asset_id"]
         if aid in seen_id:
