@@ -65,3 +65,6 @@ ngay,ct,phien_ban,loai,file,bytes,sha256,duration_s,link
 2026-11-01,CT-0013,v1,anh,media/CT-0013/CT-0013_p01.png,785212,e741d26eb2e78a32,,https://raw.githubusercontent.com/derivallcc/derival-media/main/media/CT-0013/CT-0013_p01.png
 2026-11-01,CT-0013,v1,anh,media/CT-0013/CT-0013_p01.jpg,139136,27a614f5e2f34bea,,https://raw.githubusercontent.com/derivallcc/derival-media/main/media/CT-0013/CT-0013_p01.jpg
 2026-11-01,CT-0013,v1,post,media/CT-0013/CT-0013_post.md,913,2410c2a763f73000,,https://raw.githubusercontent.com/derivallcc/derival-media/main/media/CT-0013/CT-0013_post.md
+2026-12-16,CT-0046,v1,video,media/CT-0046/CT-0046_v1.mp4,2894457,35440e5c403f8ce7,49.8,https://raw.githubusercontent.com/derivallcc/derival-media/main/media/CT-0046/CT-0046_v1.mp4
+2026-12-16,CT-0046,v1,script,media/CT-0046/CT-0046_v1_script.md,2259,86727124343d7bc0,,https://raw.githubusercontent.com/derivallcc/derival-media/main/media/CT-0046/CT-0046_v1_script.md
+2026-12-16,CT-0046,v1,post,media/CT-0046/CT-0046_post.md,2950,c1ea4a0eafee9399,,https://raw.githubusercontent.com/derivallcc/derival-media/main/media/CT-0046/CT-0046_post.md
